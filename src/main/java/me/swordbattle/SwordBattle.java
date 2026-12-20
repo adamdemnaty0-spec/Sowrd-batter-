@@ -154,7 +154,7 @@ public final class SwordBattle extends JavaPlugin implements Listener, CommandEx
                 int stunSeconds = config.getInt("durations.stun-seconds", 4);
 
                 // Apply Slowness and Jump Boost (freeze effect)
-                target.addPotionEffect(new PotionEffect(PotionEffectType.SLOW, stunSeconds * 20, 255));
+                target.addPotionEffect(new PotionEffect(PotionEffectType.SLOWNESS, stunSeconds * 20, 255));
                 target.addPotionEffect(new PotionEffect(PotionEffectType.JUMP_BOOST, stunSeconds * 20, 128));
 
                 attacker.sendMessage(ChatColor.YELLOW + "Stunned " + target.getName() + " for " + stunSeconds + " seconds!");
