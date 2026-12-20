@@ -1,0 +1,14 @@
+name: SwordBattle
+version: 1.0.0
+main: me.swordbattle.SwordBattle
+api-version: '26.1.2'
+description: Three custom event swords: Speed, Stun and Dash.
+commands:
+  swords:
+    description: Admin commands for SwordBattle
+    usage: /swords <give|list|reload>
+    permission: swordbattle.admin
+permissions:
+  swordbattle.admin:
+    description: Allows managing SwordBattle swords
+    
