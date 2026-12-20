@@ -1,0 +1,7 @@
+  speed: 18
+  stun: 22
+  dash: 8
+durations:
+  speed-seconds: 6
+  stun-seconds: 4
+speed-amplifier: 1
